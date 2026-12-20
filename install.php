@@ -3,84 +3,75 @@ ini_set('display_errors', '1');
 ini_set('display_startup_errors', '1');
 error_reporting(E_ALL);
 if (session_status() === PHP_SESSION_NONE) { session_start(); }
-
 $configFile = __DIR__ . '/config.php';
 $error = '';
 $success = '';
-
 if (file_exists($configFile) && !isset($_GET['reinstall'])) {
-    header('Location: index.php?rpage=home');
-    exit;
+header('Location: index.php?rpage=home');
+exit;
 }
-
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $db_host = trim($_POST['db_host'] ?? '');
-    $db_name = trim($_POST['db_name'] ?? '');
-    $db_user = trim($_POST['db_user'] ?? '');
-    $db_pass = $_POST['db_pass'] ?? '';
-    $site_title = trim($_POST['site_title'] ?? 'ROYSTHEA77');
-    $site_tagline = trim($_POST['site_tagline'] ?? 'Menembus Malam, Menjemput Siang');
-    $site_url = rtrim(trim($_POST['site_url'] ?? 'https://tp77.byethost4.com'), '/') . '/';
-    $admin_name = trim($_POST['admin_name'] ?? 'Admin');
-    $admin_email = trim($_POST['admin_email'] ?? '');
-    $admin_pass = $_POST['admin_pass'] ?? '';
-
-    if (!$db_host || !$db_name || !$db_user || !$admin_email || !$admin_pass) {
-        $error = 'Host, Nama DB, User DB, Email Admin, dan Password Admin wajib diisi.';
-    } else {
-        try {
-            $pdo = new PDO(
-                "mysql:host={$db_host};dbname={$db_name};charset=utf8mb4",
-                $db_user,
-                $db_pass,
-                [
-                    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-                    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-                ]
-            );
-
-            $pdo->exec("CREATE TABLE IF NOT EXISTS site_settings (
-                skey VARCHAR(64) PRIMARY KEY,
-                svalue TEXT NOT NULL
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
-
-            $pdo->exec("CREATE TABLE IF NOT EXISTS categories (
-                id INT AUTO_INCREMENT PRIMARY KEY,
-                slug VARCHAR(64) NOT NULL UNIQUE,
-                name VARCHAR(100) NOT NULL,
-                is_physical TINYINT(1) DEFAULT 0,
-                status TINYINT(1) DEFAULT 1,
-                sort_order INT DEFAULT 0
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
-
-            $pdo->exec("CREATE TABLE IF NOT EXISTS products (
-                id INT AUTO_INCREMENT PRIMARY KEY,
-                code VARCHAR(50) NOT NULL UNIQUE,
-                category VARCHAR(64) NOT NULL,
-                name VARCHAR(150) NOT NULL,
-                is_physical TINYINT(1) DEFAULT 0,
-                weight_gram INT DEFAULT 0,
-                stock INT DEFAULT 99,
-                price_idr INT DEFAULT 0,
-                price_usd DECIMAL(10,2) DEFAULT 0.00,
-                status TINYINT(1) DEFAULT 1
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
-
-            $pdo->exec("CREATE TABLE IF NOT EXISTS users (
-                id INT AUTO_INCREMENT PRIMARY KEY,
-                name VARCHAR(100) NOT NULL,
-                email VARCHAR(150) NOT NULL UNIQUE,
-                password VARCHAR(255) NOT NULL,
-                role VARCHAR(20) DEFAULT 'member',
-                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
-
-            $pdo->exec("CREATE TABLE IF NOT EXISTS transactions (
-                id INT AUTO_INCREMENT PRIMARY KEY,
-                user_id INT NULL,
-                ref_id VARCHAR(80) NOT NULL,
-                product_name VARCHAR(150) NOT NULL,
-                target_number VARCHAR(150) NOT NULL,
+$db_host = trim($_POST['db_host'] ?? '');
+$db_name = trim($_POST['db_name'] ?? '');
+$db_user = trim($_POST['db_user'] ?? '');
+$db_pass = $_POST['db_pass'] ?? '';
+$site_title = trim($_POST['site_title'] ?? 'ROYSTHEA77');
+$site_tagline = trim($_POST['site_tagline'] ?? 'Menembus Malam, Menjemput Siang');
+$site_url = rtrim(trim($_POST['site_url'] ?? 'https://tp77.byethost4.com'), '/') . '/';
+$admin_name = trim($_POST['admin_name'] ?? 'Admin');
+$admin_email = trim($_POST['admin_email'] ?? '');
+$admin_pass = $_POST['admin_pass'] ?? '';
+if (!$db_host || !$db_name || !$db_user || !$admin_email || !$admin_pass) {
+$error = 'Host, Nama DB, User DB, Email Admin, dan Password Admin wajib diisi.';
+} else {
+try {
+$pdo = new PDO(
+"mysql:host={$db_host};dbname={$db_name};charset=utf8mb4",
+$db_user,
+$db_pass,
+[
+PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+]
+);
+$pdo->exec("CREATE TABLE IF NOT EXISTS site_settings (
+skey VARCHAR(64) PRIMARY KEY,
+svalue TEXT NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+$pdo->exec("CREATE TABLE IF NOT EXISTS categories (
+id INT AUTO_INCREMENT PRIMARY KEY,
+slug VARCHAR(64) NOT NULL UNIQUE,
+name VARCHAR(100) NOT NULL,
+is_physical TINYINT(1) DEFAULT 0,
+status TINYINT(1) DEFAULT 1,
+sort_order INT DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+$pdo->exec("CREATE TABLE IF NOT EXISTS products (
+id INT AUTO_INCREMENT PRIMARY KEY,
+code VARCHAR(50) NOT NULL UNIQUE,
+category VARCHAR(64) NOT NULL,
+name VARCHAR(150) NOT NULL,
+is_physical TINYINT(1) DEFAULT 0,
+weight_gram INT DEFAULT 0,
+stock INT DEFAULT 99,
+price_idr INT DEFAULT 0,
+price_usd DECIMAL(10,2) DEFAULT 0.00,
+status TINYINT(1) DEFAULT 1
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+$pdo->exec("CREATE TABLE IF NOT EXISTS users (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+email VARCHAR(150) NOT NULL UNIQUE,
+password VARCHAR(255) NOT NULL,
+role VARCHAR(20) DEFAULT 'member',
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+$pdo->exec("CREATE TABLE IF NOT EXISTS transactions (
+id INT AUTO_INCREMENT PRIMARY KEY,
+user_id INT NULL,
+ref_id VARCHAR(80) NOT NULL,
+product_name VARCHAR(150) NOT NULL,
+target_number VARCHAR(150) NOT NULL,
                 shipping_address TEXT NULL,
                 is_physical TINYINT(1) DEFAULT 0,
                 shipping_fee_idr INT DEFAULT 0,
