@@ -58,93 +58,81 @@ $catIcons = [
 </head><?php
 // roysthea-skin.php — Konversi penuh dari Blogger XML ROYSTHEA DIGITAL ke HTML + PHP
 $roystheaVars = [
-    // ROYSTHEA - VARIABLE
-    'tagline'          => 'Roysthea',
-    'separator'        => ' - ',
-    'description'      => '',
-    'cover'            => 'Cover',
-    'logo'             => 'ROYSTHEA DIGITAL',
-    'favicon'          => 'Favicon ico',
-    'analyticId'       => 'XY4WV3LY4P',
-    'caPubAdsense'     => 'pub-8095215920624768',
-    'autoTOC'          => 'true',
-    'positionTOC'      => 'noscript',
-    'maxLabel'         => '3',
-    'firebaseUrl'      => '',
-    'safeAds'          => 'false',
-    'limitAdsClick'    => '3',
-    'safeLinkUrl'      => '/p/safelink.html',
-    'safeLinkGenerate' => '.safelink',
-    'ignoreSafeLink'   => '',
-
-    // ROYSTHEA SKIN VARIABEL
-    'body.background.color' => '#ededed',
-    'body.text.color'       => '#333333',
-    'body.text.font'        => "normal normal 14px system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif",
-    'body.text.family'      => "system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif",
-
-    'header' => "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Cdefs%3E%3CradialGradient id='bgGrad' cx='50%25' cy='50%25' r='75%25' fx='30%25' fy='30%25'%3E%3Cstop offset='0%25' stop-color='%23FFD700'/%3E%3Cstop offset='35%25' stop-color='%23FF8C00'/%3E%3Cstop offset='70%25' stop-color='%23E65100'/%3E%3Cstop offset='100%25' stop-color='%238B2500'/%3E%3C/radialGradient%3E%3ClinearGradient id='waveGrad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FFE082' stop-opacity='0.8'/%3E%3Cstop offset='50%25' stop-color='%23FF6F00' stop-opacity='0.6'/%3E%3Cstop offset='100%25' stop-color='%23BF360C' stop-opacity='0.9'/%3E%3C/linearGradient%3E%3ClinearGradient id='waveGrad2' x1='100%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FFB300' stop-opacity='0.7'/%3E%3Cstop offset='60%25' stop-color='%23D84315' stop-opacity='0.8'/%3E%3Cstop offset='100%25' stop-color='%234E0D00' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.9'/%3E%3Cstop offset='40%25' stop-color='%23FFE082' stop-opacity='0.5'/%3E%3Cstop offset='100%25' stop-color='%23FF6F00' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cfilter id='blurSoft' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='15'/%3E%3C/filter%3E%3Cfilter id='blurStrong' x='-50%25' y='-50%25' width='200%25' height='200%25'%3E%3CfeGaussianBlur stdDeviation='40'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3Ccircle cx='450' cy='450' r='350' fill='url(%23glow)' filter='url(%23blurStrong)'/%3E%3Ccircle cx='1100' cy='850' r='250' fill='url(%23glow)' opacity='0.6' filter='url(%23blurStrong)'/%3E%3Cpath d='M 1200 -50 C 1500 200, 1800 100, 1970 450 L 1970 -50 Z' fill='url(%23waveGrad2)' opacity='0.8'/%3E%3Cpath d='M -50 700 C 400 450, 900 300, 1970 150 L 1970 400 C 1200 650, 600 500, -50 900 Z' fill='url(%23waveGrad1)'/%3E%3Cpath d='M -50 950 C 500 650, 1100 800, 1970 400 L 1970 900 C 1300 1100, 500 1100, -50 1150 Z' fill='url(%23waveGrad2)'/%3E%3Cpath d='M -50 1000 C 600 700, 1200 650, 1970 1000 L 1970 1150 L -50 1150 Z' fill='%23FFA000' opacity='0.6' filter='url(%23blurSoft)'/%3E%3Cg fill='%23FFFFFF' opacity='0.25'%3E%3Ccircle cx='200' cy='150' r='60' filter='url(%23blurSoft)'/%3E%3Ccircle cx='100' cy='730' r='80' filter='url(%23blurSoft)'/%3E%3Ccircle cx='700' cy='480' r='45' filter='url(%23blurSoft)' opacity='0.35'/%3E%3Ccircle cx='980' cy='270' r='70' filter='url(%23blurSoft)'/%3E%3Ccircle cx='1040' cy='450' r='60' filter='url(%23blurSoft)'/%3E%3Ccircle cx='1070' cy='580' r='75' filter='url(%23blurSoft)' opacity='0.4'/%3E%3Ccircle cx='1650' cy='250' r='50' filter='url(%23blurSoft)'/%3E%3C/g%3E%3Cg fill='%23FFFFFF'%3E%3Ccircle cx='300' cy='200' r='3' opacity='0.8'/%3E%3Ccircle cx='480' cy='320' r='2' opacity='0.6'/%3E%3Ccircle cx='550' cy='180' r='4' opacity='0.9'/%3E%3Ccircle cx='750' cy='350' r='2.5' opacity='0.7'/%3E%3Ccircle cx='850' cy='600' r='3' opacity='0.8'/%3E%3Ccircle cx='920' cy='780' r='2' opacity='0.5'/%3E%3Ccircle cx='1150' cy='300' r='4' opacity='0.9'/%3E%3Ccircle cx='1380' cy='480' r='3' opacity='0.7'/%3E%3Ccircle cx='1450' cy='220' r='2' opacity='0.6'/%3E%3Ccircle cx='1600' cy='620' r='3.5' opacity='0.8'/%3E%3Ccircle cx='1750' cy='310' r='2' opacity='0.9'/%3E%3Ccircle cx='1320' cy='920' r='3' opacity='0.8'/%3E%3Ccircle cx='980' cy='950' r='4' opacity='0.7'/%3E%3Ccircle cx='680' cy='880' r='2' opacity='0.6'/%3E%3C/g%3E%3C/svg%3E",
-    'header.dasi' => "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52' viewBox='0 0 60 52'%3E%3Crect width='60' height='52' fill='%232A0845'/%3E%3Cpath d='M30 0 L55 15 L55 45 L30 60 L5 45 L5 15 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpath d='M0 -26 L25 -11 L25 19 L0 34 L-25 19 L-25 -11 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpath d='M60 -26 L85 -11 L85 19 L60 34 L35 19 L35 -11 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpolygon points='30,12 45,21 45,39 30,48 15,39 15,21' fill='%239D4EDD' opacity='0.25'/%3E%3C/svg%3E",
-    'fill'   => 'ededed',
-    'stroke' => 'ffffff',
-
-    // Main Color
-    'keycolor'          => '#f67938',
-    'body.background'   => '#ffffff',
-    'body_background'   => '#ffffff',
-    'posts.title.color' => '#000000',
-    'body.link.color'   => '#f67938',
-    'body.hover.color'  => '#f46013',
-    'border.color'      => '#efefef',
-    'posts.text.color'  => '#f67938',
-
-    // Typography
-    'body.text' => "normal normal 16px system-ui,-apple-system,Segoe UI,Helvetica Neue,Arial,Noto Sans,Liberation Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji",
-    'posts.title' => 'normal bold 40px var(--bs-font-sans-serif)',
-    'title.h2' => '26px',
-    'title.h3' => '22px',
-    'title.h4' => '20px',
-    'title.h5' => '18px',
-    'title.h6' => '16px',
-
-    // Logo
-    'logo.width'        => '200px',
-    'logo.width.mobile' => '150px',
-
-    // Header Color
-    'header.bg'     => '#ffffff',
-    'header.color'  => '#686868',
-    'header.border' => '#efefef',
-
-    // Menu
-    'tabs.font'           => 'normal bold 16px var(--bs-font-sans-serif)',
-    'tabs.color'          => '#686868',
-    'tabs.hover'          => '#f67938',
-    'tabs.selected.color' => '#f67938',
-
-    // Dropdown Menu
-    'dropdown.font'     => '15px',
-    'dropdown.bg'       => '#ffffff',
-    'dropdown.color'    => '#686868',
-    'dropdown.hover'    => '#f67938',
-    'dropdown.selected' => '#f67938',
-
-    // Footer Color
-    'footer.bg'     => '#212529',
-    'footer.color'  => '#9fa6ad',
-    'footer.link'   => '#9fa6ad',
-    'footer.border' => '#323539',
-
-    // Socket Color
-    'socket.bg'    => '#09080c',
-    'socket.color' => '#9fa6ad',
-
-    // Button
-    'posts.icons.color'     => '#f67938',
-    'labels.background.color' => '#f46013',
-
-    // Comment Form
-    'posts.background.color' => 'rgba(0,0,0,0)',
+// ROYSTHEA - VARIABLE
+'tagline'          => 'Roysthea',
+'separator'        => ' - ',
+'description'      => '',
+'cover'            => 'Cover',
+'logo'             => 'ROYSTHEA DIGITAL',
+'favicon'          => 'Favicon ico',
+'analyticId'       => 'XY4WV3LY4P',
+'caPubAdsense'     => 'pub-8095215920624768',
+'autoTOC'          => 'true',
+'positionTOC'      => 'noscript',
+'maxLabel'         => '3',
+'firebaseUrl'      => '',
+'safeAds'          => 'false',
+'limitAdsClick'    => '3',
+'safeLinkUrl'      => '/p/safelink.html',
+'safeLinkGenerate' => '.safelink',
+'ignoreSafeLink'   => '',
+// ROYSTHEA SKIN VARIABEL
+'body.background.color' => '#ededed',
+'body.text.color'       => '#333333',
+'body.text.font'        => "normal normal 14px system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif",
+'body.text.family'      => "system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif",
+'header' => "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Cdefs%3E%3CradialGradient id='bgGrad' cx='50%25' cy='50%25' r='75%25' fx='30%25' fy='30%25'%3E%3Cstop offset='0%25' stop-color='%23FFD700'/%3E%3Cstop offset='35%25' stop-color='%23FF8C00'/%3E%3Cstop offset='70%25' stop-color='%23E65100'/%3E%3Cstop offset='100%25' stop-color='%238B2500'/%3E%3C/radialGradient%3E%3ClinearGradient id='waveGrad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FFE082' stop-opacity='0.8'/%3E%3Cstop offset='50%25' stop-color='%23FF6F00' stop-opacity='0.6'/%3E%3Cstop offset='100%25' stop-color='%23BF360C' stop-opacity='0.9'/%3E%3C/linearGradient%3E%3ClinearGradient id='waveGrad2' x1='100%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FFB300' stop-opacity='0.7'/%3E%3Cstop offset='60%25' stop-color='%23D84315' stop-opacity='0.8'/%3E%3Cstop offset='100%25' stop-color='%234E0D00' stop-opacity='0.95'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.9'/%3E%3Cstop offset='40%25' stop-color='%23FFE082' stop-opacity='0.5'/%3E%3Cstop offset='100%25' stop-color='%23FF6F00' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cfilter id='blurSoft' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='15'/%3E%3C/filter%3E%3Cfilter id='blurStrong' x='-50%25' y='-50%25' width='200%25' height='200%25'%3E%3CfeGaussianBlur stdDeviation='40'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='1920' height='1080' fill='url(%23bgGrad)'/%3E%3Ccircle cx='450' cy='450' r='350' fill='url(%23glow)' filter='url(%23blurStrong)'/%3E%3Ccircle cx='1100' cy='850' r='250' fill='url(%23glow)' opacity='0.6' filter='url(%23blurStrong)'/%3E%3Cpath d='M 1200 -50 C 1500 200, 1800 100, 1970 450 L 1970 -50 Z' fill='url(%23waveGrad2)' opacity='0.8'/%3E%3Cpath d='M -50 700 C 400 450, 900 300, 1970 150 L 1970 400 C 1200 650, 600 500, -50 900 Z' fill='url(%23waveGrad1)'/%3E%3Cpath d='M -50 950 C 500 650, 1100 800, 1970 400 L 1970 900 C 1300 1100, 500 1100, -50 1150 Z' fill='url(%23waveGrad2)'/%3E%3Cpath d='M -50 1000 C 600 700, 1200 650, 1970 1000 L 1970 1150 L -50 1150 Z' fill='%23FFA000' opacity='0.6' filter='url(%23blurSoft)'/%3E%3Cg fill='%23FFFFFF' opacity='0.25'%3E%3Ccircle cx='200' cy='150' r='60' filter='url(%23blurSoft)'/%3E%3Ccircle cx='100' cy='730' r='80' filter='url(%23blurSoft)'/%3E%3Ccircle cx='700' cy='480' r='45' filter='url(%23blurSoft)' opacity='0.35'/%3E%3Ccircle cx='980' cy='270' r='70' filter='url(%23blurSoft)'/%3E%3Ccircle cx='1040' cy='450' r='60' filter='url(%23blurSoft)'/%3E%3Ccircle cx='1070' cy='580' r='75' filter='url(%23blurSoft)' opacity='0.4'/%3E%3Ccircle cx='1650' cy='250' r='50' filter='url(%23blurSoft)'/%3E%3C/g%3E%3Cg fill='%23FFFFFF'%3E%3Ccircle cx='300' cy='200' r='3' opacity='0.8'/%3E%3Ccircle cx='480' cy='320' r='2' opacity='0.6'/%3E%3Ccircle cx='550' cy='180' r='4' opacity='0.9'/%3E%3Ccircle cx='750' cy='350' r='2.5' opacity='0.7'/%3E%3Ccircle cx='850' cy='600' r='3' opacity='0.8'/%3E%3Ccircle cx='920' cy='780' r='2' opacity='0.5'/%3E%3Ccircle cx='1150' cy='300' r='4' opacity='0.9'/%3E%3Ccircle cx='1380' cy='480' r='3' opacity='0.7'/%3E%3Ccircle cx='1450' cy='220' r='2' opacity='0.6'/%3E%3Ccircle cx='1600' cy='620' r='3.5' opacity='0.8'/%3E%3Ccircle cx='1750' cy='310' r='2' opacity='0.9'/%3E%3Ccircle cx='1320' cy='920' r='3' opacity='0.8'/%3E%3Ccircle cx='980' cy='950' r='4' opacity='0.7'/%3E%3Ccircle cx='680' cy='880' r='2' opacity='0.6'/%3E%3C/g%3E%3C/svg%3E",
+'header.dasi' => "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52' viewBox='0 0 60 52'%3E%3Crect width='60' height='52' fill='%232A0845'/%3E%3Cpath d='M30 0 L55 15 L55 45 L30 60 L5 45 L5 15 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpath d='M0 -26 L25 -11 L25 19 L0 34 L-25 19 L-25 -11 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpath d='M60 -26 L85 -11 L85 19 L60 34 L35 19 L35 -11 Z' fill='none' stroke='%23C77DFF' stroke-width='2' opacity='0.4'/%3E%3Cpolygon points='30,12 45,21 45,39 30,48 15,39 15,21' fill='%239D4EDD' opacity='0.25'/%3E%3C/svg%3E",
+'fill'   => 'ededed',
+'stroke' => 'ffffff',
+// Main Color
+'keycolor'          => '#f67938',
+'body.background'   => '#ffffff',
+'body_background'   => '#ffffff',
+'posts.title.color' => '#000000',
+'body.link.color'   => '#f67938',
+'body.hover.color'  => '#f46013',
+'border.color'      => '#efefef',
+'posts.text.color'  => '#f67938',
+// Typography
+'body.text' => "normal normal 16px system-ui,-apple-system,Segoe UI,Helvetica Neue,Arial,Noto Sans,Liberation Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji",
+'posts.title' => 'normal bold 40px var(--bs-font-sans-serif)',
+'title.h2' => '26px',
+'title.h3' => '22px',
+'title.h4' => '20px',
+'title.h5' => '18px',
+'title.h6' => '16px',
+// Logo
+'logo.width'        => '200px',
+'logo.width.mobile' => '150px',
+// Header Color
+'header.bg'     => '#ffffff',
+'header.color'  => '#686868',
+'header.border' => '#efefef',
+// Menu
+'tabs.font'           => 'normal bold 16px var(--bs-font-sans-serif)',
+'tabs.color'          => '#686868',
+'tabs.hover'          => '#f67938',
+'tabs.selected.color' => '#f67938',
+// Dropdown Menu
+'dropdown.font'     => '15px',
+'dropdown.bg'       => '#ffffff',
+'dropdown.color'    => '#686868',
+'dropdown.hover'    => '#f67938',
+'dropdown.selected' => '#f67938',
+// Footer Color
+'footer.bg'     => '#212529',
+'footer.color'  => '#9fa6ad',
+'footer.link'   => '#9fa6ad',
+'footer.border' => '#323539',
+// Socket Color
+'socket.bg'    => '#09080c',
+'socket.color' => '#9fa6ad',
+// Button
+'posts.icons.color'     => '#f67938',
+'labels.background.color' => '#f46013',
+// Comment Form
+'posts.background.color' => 'rgba(0,0,0,0)',
 ];
 // Jika sudah ada $settings dari DB/config.php, timpa nilai yang sesuai
 if (isset($settings) && is_array($settings)) {
@@ -175,7 +163,7 @@ $homepageUrl      = rtrim($canonicalUrl, '/') . '/';
 $bodyClass        = $bodyClass ?? 'roysthea-page';
 $h = static fn(string $v): string => htmlspecialchars($v, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 $resizeImg = static function (string $url, int $size = 32): string {
-    return $url;
+return $url;
 };
 $metaTitle = $isHomepage
 ? $blogTitle . ($roystheaVars['tagline'] !== '' ? $roystheaVars['separator'] . $roystheaVars['tagline'] : '')
@@ -430,15 +418,15 @@ ROYSTHEA<tspan fill="#007700">77</tspan>
 </svg>
 SVG;
 $headerWidgets = [
-    [
-        'id'      => 'HTML1',
-        'locked'  => true,
-        'title'   => 'ROYSTHEA DIGITAL',
-        'type'    => 'HTML',
-        'version' => '2',
-        'visible' => true,
-        'content' => $headerLogoSvg,
-    ],
+[
+'id'      => 'HTML1',
+'locked'  => true,
+'title'   => 'ROYSTHEA DIGITAL',
+'type'    => 'HTML',
+'version' => '2',
+'visible' => true,
+'content' => $headerLogoSvg,
+],
 ];
 ?>
 <header class="header-navigation" content="itemid" id="header" itemid="#header" itemscope="itemscope" itemtype="https://schema.org/WPHeader">
