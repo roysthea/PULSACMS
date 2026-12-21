@@ -449,37 +449,32 @@ $headerWidgets = [
 </header>
 <?php
 $dasiItems = [
-    ['text' => 'Promo Pulsa & Data 24 Jam', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
-    ['text' => 'Top Up Game Instan • QRIS', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
-    ['text' => 'Cek SN & Token Otomatis', 'url' => function_exists('rpage_url') ? rpage_url('dashboard') : 'index.php?rpage=dashboard'],
-    ['text' => 'DANA, OVO, GoPay & COD', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
+['text' => 'Promo Pulsa & Data 24 Jam', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
+['text' => 'Top Up Game Instan • QRIS', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
+['text' => 'Cek SN & Token Otomatis', 'url' => function_exists('rpage_url') ? rpage_url('dashboard') : 'index.php?rpage=dashboard'],
+['text' => 'DANA, OVO, GoPay & COD', 'url' => function_exists('rpage_url') ? rpage_url('shop') : 'index.php?rpage=shop'],
 ];
 $picked   = $dasiItems[array_rand($dasiItems)];
 $dasiText = $picked['text'];
 $dasiUrl  = $picked['url'];
 ?>
 <div class="header-dasi" role="region" aria-label="Info Promo">
-  <span style="display:inline-flex;align-items:center;justify-content:center;gap:6px;max-width:100%;">
-    <svg width="13" height="13" viewBox="0 0 24 24" fill="#ffd700" style="flex:0 0 auto;display:block;" aria-hidden="true"><path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z"/></svg>
-    <a href="<?= htmlspecialchars($dasiUrl, ENT_QUOTES, 'UTF-8') ?>" style="color:#ffffff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"><?= htmlspecialchars($dasiText, ENT_QUOTES, 'UTF-8') ?></a>
-    <a href="<?= htmlspecialchars($dasiUrl, ENT_QUOTES, 'UTF-8') ?>" style="color:#ffd700;text-decoration:none;font-weight:700;flex:0 0 auto;white-space:nowrap;" aria-label="Selengkapnya" title="Selengkapnya">&rarr;</a>
-  </span>
+<span style="display:inline-flex;align-items:center;justify-content:center;gap:6px;max-width:100%;">
+<svg width="13" height="13" viewBox="0 0 24 24" fill="#ffd700" style="flex:0 0 auto;display:block;" aria-hidden="true"><path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z"/></svg>
+<a href="<?= htmlspecialchars($dasiUrl, ENT_QUOTES, 'UTF-8') ?>" style="color:#ffffff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"><?= htmlspecialchars($dasiText, ENT_QUOTES, 'UTF-8') ?></a>
+<a href="<?= htmlspecialchars($dasiUrl, ENT_QUOTES, 'UTF-8') ?>" style="color:#ffd700;text-decoration:none;font-weight:700;flex:0 0 auto;white-space:nowrap;" aria-label="Selengkapnya" title="Selengkapnya">&rarr;</a>
+</span>
 </div>
 <div class="header-jass"></div>
 <div class="rd-below-search-logo">
 <div class="rd-below-search-inner">
 <div class="rd-brand-badge">
-<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+
 <div>
-<div class="rd-brand-title"><?= htmlspecialchars($siteTitle) ?></div>
-<div class="rd-brand-tag"><?= htmlspecialchars($siteTagline) ?></div>
+<div class="rd-brand-title">
 </div>
 </div>
 <div class="rd-brand-actions">
-<a href="<?= rpage_url('home') ?>" class="rd-pill-link">Home</a>
-<a href="<?= rpage_url('shop') ?>" class="rd-pill-link">Shop</a>
-<a href="<?= rpage_url('blog') ?>" class="rd-pill-link">Blog</a>
-<a href="<?= rpage_url('admin') ?>" class="rd-pill-link">Admin</a>
 </div>
 </div>
 </div>
