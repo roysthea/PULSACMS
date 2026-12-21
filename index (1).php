@@ -465,20 +465,8 @@ $dasiUrl  = $picked['url'];
 <a href="<?= htmlspecialchars($dasiUrl, ENT_QUOTES, 'UTF-8') ?>" style="color:#ffd700;text-decoration:none;font-weight:700;flex:0 0 auto;white-space:nowrap;" aria-label="Selengkapnya" title="Selengkapnya">&rarr;</a>
 </span>
 </div>
-<div class="header-jass"></div>
-<div class="rd-below-search-logo">
-<div class="rd-below-search-inner">
-<div class="rd-brand-badge">
-
-<div>
-<div class="rd-brand-title">
+<div class="header-jass">
 </div>
-</div>
-<div class="rd-brand-actions">
-</div>
-</div>
-</div>
-
 <main class="mp-container">
 <?php
 switch ($rpage) {
@@ -490,36 +478,6 @@ case 'admin': include __DIR__ . '/admin/index.php'; break;
 case 'home':
 default:
 ?>
-<section class="mp-hero-card">
-<div class="mp-hero-top">
-<div class="mp-hero-brand">
-<svg width="42" height="42" viewBox="0 0 60 52" fill="none"><g stroke="#18181b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42 H32 L42 27 H22 Z"/><path d="M27 27 L42 9 L56 23"/><path d="M56 23 L51 32"/></g></svg>
-<div>
-<h1>ROYSTHEA<span>77</span></h1>
-<div class="mp-tagline"><?= htmlspecialchars($siteTagline) ?></div>
-</div>
-</div>
-<a class="mp-hero-pill" href="<?= rpage_url('blog') ?>" title="Buka Blog"><span>Blog</span></a>
-</div>
-<div style="margin:10px 0;">
-<?php if (isset($_SESSION['user_id'])): ?>
-<div style="font-size:12px;">Member &bull; <?php echo htmlspecialchars($_SESSION['user_name']); ?></div>
-<div style="font-weight:800; font-size:16px;"><?php echo $user_paid_count; ?> Transaksi Aktif</div>
-<?php else: ?>
-<div style="font-size:12px;">QRIS Barcode &bull; Dompet Digital ID &bull; PayPal &amp; COD</div>
-<div style="font-weight:800; font-size:16px;">Digital &amp; Produk Fisik</div>
-<?php endif; ?>
-</div>
-<div class="mp-hero-bottom-bar">
-<?php if (!isset($_SESSION['user_id'])): ?>
-<span style="font-size:12px;">Masuk dengan akun member untuk SN, Token &amp; Resi</span>
-<a class="mp-pill-action" href="<?= rpage_url('login') ?>">Masuk &rarr;</a>
-<?php else: ?>
-<span style="font-size:12px;">Cek SN, Token PLN &amp; Nomor Resi di Dashboard</span>
-<a class="mp-pill-action" href="<?= rpage_url('dashboard') ?>">Dashboard &rarr;</a>
-<?php endif; ?>
-</div>
-</section>
 <section class="mp-app-card">
 <div class="mp-card-head">
 <div>
